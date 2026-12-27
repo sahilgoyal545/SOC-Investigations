@@ -64,3 +64,7 @@ as compromised.
 - Endpoint detection analysis
 - PowerShell investigation
 - MITRE ATT&CK mapping
+
+## Report
+
+[View Full Investigation Report](./report.md)
