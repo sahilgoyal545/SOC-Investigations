@@ -67,4 +67,4 @@ as compromised.
 
 ## Report
 
-[View Full Investigation Report](./report.md)
+[View Full Investigation Report](./REPORT.md)
