@@ -20,7 +20,7 @@ I had a file **Practice-Security.evtx** consisting of some windows events.
 
 ### Event logs 
 
-14 unsuccessful attempts of login followed by one successful login.
+14 failed attempts of login followed by one successful login.
 
 **Timestamp:** 2025-05-17 22:53:26 UTC
 
@@ -36,7 +36,7 @@ We need to configure the security properly.
 
 ## 5. Observations
 
-It was a brute force attack with password guessing. They attempted 14 unsuccessful logins and than after the successful login. The adversary made a new user and gave him access of two groups.  
+It was a brute force attack with password guessing. They attempted 14 failed logins and than after the successful login. The adversary made a new user and gave him access of two groups.  
 
 ## 6. Incident response
 
